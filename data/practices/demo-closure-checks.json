@@ -1,0 +1,34 @@
+{
+  "practice": {
+    "id": "demo-closure-checks",
+    "title": "Demo · Review planned closures before publication",
+    "theme": "Roadworks & closures",
+    "process": "Data quality",
+    "country": "Example country",
+    "nap": "",
+    "scope": "Regional",
+    "coverage": "Fictional road network",
+    "audience": "Road authority",
+    "audienceStage": "Planning",
+    "stage": "Unknown",
+    "status": "Draft",
+    "summary": "A fictional case showing how to document quality checks for road closures.",
+    "challenge": "A road closure may change shortly before it starts.",
+    "approach": "Check the location, start date and diversion before each update.",
+    "result": "",
+    "lesson": "Keep a clear record of changes.",
+    "standards": "",
+    "source": "Fictional example for testing the toolkit.",
+    "followup": "",
+    "url": ""
+  },
+  "dataTypes": [
+    {
+      "type": "RTTI:road-closures",
+      "confidence": "Direct",
+      "rationale": "The example describes road closures."
+    }
+  ],
+  "standards": [],
+  "relatedPractices": []
+}

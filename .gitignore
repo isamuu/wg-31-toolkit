@@ -1,0 +1,5 @@
+dist/
+dist-workshop/
+local/
+node_modules/
+.env*

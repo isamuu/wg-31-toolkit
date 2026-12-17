@@ -1,0 +1,265 @@
+{
+  "vocab": {
+    "theme": [
+      "Roadworks & closures",
+      "Freight & urban access",
+      "Parking",
+      "Public transport & multimodal",
+      "Shared mobility",
+      "Cycling & walking",
+      "Road infrastructure",
+      "Road safety",
+      "NAP operations"
+    ],
+    "process": [
+      "Digitisation & collection",
+      "Data standardisation",
+      "Governance & organisation",
+      "Data quality",
+      "Publication & access",
+      "Support & guidance",
+      "Cooperation"
+    ],
+    "scope": [
+      "Local",
+      "Regional",
+      "Local to national",
+      "National",
+      "Cross-border"
+    ],
+    "audience": [
+      "Road authority",
+      "NAP operator",
+      "Municipality / region",
+      "Data holder",
+      "Service provider",
+      "Ministry / national authority",
+      "Other"
+    ],
+    "audienceStage": [
+      "Planning",
+      "Implementing",
+      "Data ready to share"
+    ],
+    "stage": [
+      "In development",
+      "Demonstrator",
+      "Pilot / beta",
+      "Early rollout",
+      "Operational",
+      "One-off deployment",
+      "Discontinued",
+      "Unknown"
+    ],
+    "status": [
+      "Draft",
+      "Described practice",
+      "Ongoing pilot",
+      "Validated practice",
+      "Solution direction",
+      "Challenge",
+      "External reference"
+    ],
+    "maturity": [
+      "Unknown",
+      "Beginner",
+      "Basic",
+      "Intermediate",
+      "Advanced",
+      "Expert"
+    ],
+    "confidence": [
+      "Direct",
+      "Candidate",
+      "Supporting"
+    ],
+    "kind": [
+      "Supports",
+      "Depends on",
+      "Compare",
+      "Potential link"
+    ],
+    "use": [
+      "Used",
+      "Referenced",
+      "Candidate"
+    ]
+  },
+  "schema": {
+    "Practices": [
+      "id",
+      "title",
+      "theme",
+      "process",
+      "country",
+      "nap",
+      "scope",
+      "coverage",
+      "audience",
+      "audienceStage",
+      "stage",
+      "status",
+      "summary",
+      "challenge",
+      "approach",
+      "result",
+      "lesson",
+      "standards",
+      "source",
+      "followup",
+      "url"
+    ],
+    "Practice - Data type": [
+      "practice",
+      "type",
+      "confidence",
+      "rationale"
+    ],
+    "Practice - Practice": [
+      "source",
+      "target",
+      "kind",
+      "rationale"
+    ],
+    "NAP profiles": [
+      "id",
+      "country",
+      "name",
+      "maturity",
+      "date",
+      "source",
+      "url"
+    ],
+    "Data dictionary": [
+      "key",
+      "id",
+      "scheme",
+      "label",
+      "category",
+      "definition",
+      "release",
+      "url"
+    ],
+    "Legal context": [
+      "key",
+      "scheme",
+      "item",
+      "regulation",
+      "article",
+      "reference",
+      "basis",
+      "geoscope",
+      "newDate",
+      "existingDate",
+      "drDate",
+      "obligation",
+      "note",
+      "url"
+    ],
+    "Standards": [
+      "id",
+      "name",
+      "fullName",
+      "themes",
+      "agreements",
+      "versions",
+      "summary",
+      "url"
+    ],
+    "Practice - Standard": [
+      "practice",
+      "standard",
+      "use",
+      "rationale"
+    ]
+  },
+  "labels": {
+    "Practices": [
+      "Practice ID",
+      "Title",
+      "Theme",
+      "Process category",
+      "Country",
+      "NAP ID",
+      "Scope",
+      "Practical coverage",
+      "Primary audience",
+      "Audience stage",
+      "Implementation stage",
+      "Evidence status",
+      "Summary",
+      "Challenge",
+      "Approach",
+      "Reported result",
+      "Transferable lesson",
+      "Standards and tools",
+      "Source / evidence",
+      "What to verify",
+      "Further reading URL"
+    ],
+    "Practice - Data type": [
+      "Practice ID",
+      "Data type key",
+      "Link strength",
+      "Why linked"
+    ],
+    "Practice - Practice": [
+      "From practice ID",
+      "To practice ID",
+      "Relationship",
+      "Why linked"
+    ],
+    "NAP profiles": [
+      "NAP ID",
+      "Country",
+      "NAP name",
+      "NAP LoS maturity",
+      "Assessment date",
+      "Assessment source",
+      "Assessment URL"
+    ],
+    "Data dictionary": [
+      "Data type key",
+      "Dictionary ID",
+      "Scheme",
+      "Dictionary label",
+      "Category",
+      "Definition",
+      "Release status",
+      "Dictionary URL"
+    ],
+    "Legal context": [
+      "Data type key",
+      "Scheme",
+      "Legal data item",
+      "Regulation",
+      "Article",
+      "Annex / reference",
+      "Obligation basis",
+      "Legal scope / network",
+      "New or updated data",
+      "Existing data",
+      "DR date",
+      "Conditions",
+      "Mapping note",
+      "Legal source URL"
+    ],
+    "Standards": [
+      "NTM standard ID",
+      "Standard",
+      "Full name",
+      "NTM themes",
+      "Agreement types",
+      "Versions listed by NTM",
+      "Application",
+      "NTM source URL"
+    ],
+    "Practice - Standard": [
+      "Practice ID",
+      "NTM standard ID",
+      "Use in practice",
+      "Why linked"
+    ]
+  },
+  "maturityUrl": "https://napcore.eu/wp-content/uploads/2024/09/M2.2_Overview-of-gaps-and-actions-needed-2.0.pdf#page=10"
+}

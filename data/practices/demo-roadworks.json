@@ -1,0 +1,51 @@
+{
+  "practice": {
+    "id": "demo-roadworks",
+    "title": "Demo · Publish roadworks from a shared register",
+    "theme": "Roadworks & closures",
+    "process": "Publication & access",
+    "country": "Example country",
+    "nap": "",
+    "scope": "Regional",
+    "coverage": "Fictional road network",
+    "audience": "Road authority",
+    "audienceStage": "Implementing",
+    "stage": "Unknown",
+    "status": "Draft",
+    "summary": "A fictional case showing how to describe an exchange of roadworks information.",
+    "challenge": "Several teams need consistent information about planned roadworks.",
+    "approach": "Record dates and affected road sections once and prepare a feed for reuse.",
+    "result": "",
+    "lesson": "Agree how closure changes reach the receiving services.",
+    "standards": "DATEX II is included as a possible format in this example.",
+    "source": "Fictional example for testing the toolkit.",
+    "followup": "Replace this case with an approved practice during onboarding.",
+    "url": ""
+  },
+  "dataTypes": [
+    {
+      "type": "RTTI:roadworks",
+      "confidence": "Direct",
+      "rationale": "The example describes roadworks."
+    },
+    {
+      "type": "RTTI:road-closures",
+      "confidence": "Candidate",
+      "rationale": "The same register might also record closures."
+    }
+  ],
+  "standards": [
+    {
+      "standard": "b87d19f1-1f2f-4f14-b77f-df97e6bdf577",
+      "use": "Candidate",
+      "rationale": "Check the profile for the intended exchange."
+    }
+  ],
+  "relatedPractices": [
+    {
+      "target": "demo-closure-checks",
+      "kind": "Compare",
+      "rationale": "Both examples describe how closures can be kept up to date."
+    }
+  ]
+}

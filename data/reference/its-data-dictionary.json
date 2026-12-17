@@ -1,0 +1,1145 @@
+{
+  "types": [
+    {
+      "key": "RTTI:road-network--physical-attributes_geometry",
+      "id": "road-network--physical-attributes_geometry",
+      "scheme": "RTTI",
+      "label": "geometry",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for representing in a centerline or more precise manner the geometry of a road network’s links that connect two positions and therefore form a continuous path (without branches).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-network--physical-attributes_geometry.md"
+    },
+    {
+      "key": "RTTI:road-network--physical-attributes_road-width",
+      "id": "road-network--physical-attributes_road-width",
+      "scheme": "RTTI",
+      "label": "road width",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for indicating the width of a road network’s links.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-network--physical-attributes_road-width.md"
+    },
+    {
+      "key": "RTTI:road-network--physical-attributes_number-of-lanes",
+      "id": "road-network--physical-attributes_number-of-lanes",
+      "scheme": "RTTI",
+      "label": "number of lanes",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for indicating the number of lanes of a road network’s links.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-network--physical-attributes_number-of-lanes.md"
+    },
+    {
+      "key": "RTTI:road-network--physical-attributes_gradients",
+      "id": "road-network--physical-attributes_gradients",
+      "scheme": "RTTI",
+      "label": "gradients",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for indicating the degree of inclination (or the rate ascent/descent) of a road network’s links.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-network--physical-attributes_gradients.md"
+    },
+    {
+      "key": "RTTI:road-network--physical-attributes_junctions",
+      "id": "road-network--physical-attributes_junctions",
+      "scheme": "RTTI",
+      "label": "junctions",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for identifying the location of a junction and its relationship with the remaining entities of the road network.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-network--physical-attributes_junctions.md"
+    },
+    {
+      "key": "RTTI:road-classification",
+      "id": "road-classification",
+      "scheme": "RTTI",
+      "label": "road classification",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for distinguishing the links of a road network encompassing form of way, functional, or other concerns.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-classification.md"
+    },
+    {
+      "key": "RTTI:location-of-tolling-stations",
+      "id": "location-of-tolling-stations",
+      "scheme": "RTTI",
+      "label": "location of tolling stations",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for identifying the location (e.g., coordinates of a specific point, location along a linear element, mileage) of tollbooths (physical or virtual) collecting automatically or manually tolls from passing traffic.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-of-tolling-stations.md"
+    },
+    {
+      "key": "RTTI:location-of--rest-areas",
+      "id": "location-of--rest-areas",
+      "scheme": "RTTI",
+      "label": "location of service areas and rest areas",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for identifying the location of places (typically along motorways) where drivers/motorists can stop, rest, and get access to available service facilities and amenities.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-of--rest-areas.md"
+    },
+    {
+      "key": "RTTI:location-of--their-use",
+      "id": "location-of--their-use",
+      "scheme": "RTTI",
+      "label": "location of recharging points for electric vehicles and the conditions for their use",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for disseminating the geographic location of recharging infrastructure (recharging pools), dedicated to electric vehicles, including the exact position of recharging points along with the conditions for their use.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-of--their-use.md"
+    },
+    {
+      "key": "RTTI:location-of--gas-stations",
+      "id": "location-of--gas-stations",
+      "scheme": "RTTI",
+      "label": "location of compressed natural gas, liquefied natural gas, liquefied petroleum gas stations",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for disseminating the geographic location of compressed natural gas, liquefied natural gas, and liquefied petroleum gas stations.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-of--gas-stations.md"
+    },
+    {
+      "key": "RTTI:location-of--fuel-types",
+      "id": "location-of--fuel-types",
+      "scheme": "RTTI",
+      "label": "location of of refuelling points and stations for all other fuel types",
+      "category": "Types of data on infrastructure",
+      "definition": "the minimum information required for disseminating the geographic location of refuelling points and stations, encompassing other (than the above) fuel types (e.g., gasoline, diesel, biodiesel).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-of--fuel-types.md"
+    },
+    {
+      "key": "RTTI:static-and--traffic-regulations",
+      "id": "static-and--traffic-regulations",
+      "scheme": "RTTI",
+      "label": "static and dynamic traffic regulations",
+      "category": "Crucial types of data on regulations and restrictions",
+      "definition": "the minimum information required for disseminating and describing the content of crucial traffic rules and driving regulations that are either permanent (static) or changeable over time (dynamic), considering ongoing events and prevailing conditions.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/static-and--traffic-regulations.md"
+    },
+    {
+      "key": "RTTI:traffic-circulation-plans",
+      "id": "traffic-circulation-plans",
+      "scheme": "RTTI",
+      "label": "traffic circulation plans",
+      "category": "Crucial types of data on regulations and restrictions",
+      "definition": "the minimum information required for disseminating and describing the content of plans that are developed by local authorities to control and guide traffic flows in response to known and recurring traffic conditions as well as in consideration of seasonality effects and existing limitation and constraints (e.g., existence of school zones).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/traffic-circulation-plans.md"
+    },
+    {
+      "key": "RTTI:location-and--identifying-dangers",
+      "id": "location-and--identifying-dangers",
+      "scheme": "RTTI",
+      "label": "location and identification of traffic signs reflecting traffic regulations and identifying dangers",
+      "category": "Other types of data on regulations and restrictions",
+      "definition": "the minimum information required for identifying the location and disseminating the type and direction of signs (or panels) reflecting various traffic regulations and potential hazards on the road (e.g., warning signs).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-and--identifying-dangers.md"
+    },
+    {
+      "key": "RTTI:other-static--traffic-regulations",
+      "id": "other-static--traffic-regulations",
+      "scheme": "RTTI",
+      "label": "other static and dynamic traffic regulations",
+      "category": "Other types of data on regulations and restrictions",
+      "definition": "the minimum information required for disseminating and describing the content of other traffic rules and driving regulations that are either permanent (static) or changeable over time (dynamic), considering ongoing events and prevailing conditions.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/other-static--traffic-regulations.md"
+    },
+    {
+      "key": "RTTI:identification-of--payment-methods",
+      "id": "identification-of--payment-methods",
+      "scheme": "RTTI",
+      "label": "identification of tolled roads, applicable fixed road user charges and available payment methods",
+      "category": "Other types of data on regulations and restrictions",
+      "definition": "the minimum information required for indicating that tolls apply on a road link as well as for disseminating information about the applicable road user charges and available payment methods.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/identification-of--payment-methods.md"
+    },
+    {
+      "key": "RTTI:variable-road--fulfilment-methods",
+      "id": "variable-road--fulfilment-methods",
+      "scheme": "RTTI",
+      "label": "variable road user charges and available payment methods, including retail channels and fulfilment methods",
+      "category": "Other types of data on regulations and restrictions",
+      "definition": "the minimum information required for indicating that variable charges apply on specific road links or within certain urban areas based on the attributes of a congestion (or emission) pricing policy as well as for disseminating the applicable variable road user charges and available payment methods.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/variable-road--fulfilment-methods.md"
+    },
+    {
+      "key": "RTTI:road-closures",
+      "id": "road-closures",
+      "scheme": "RTTI",
+      "label": "road closures",
+      "category": "Crucial types of data on the state of the network",
+      "definition": "dynamic information disseminating the closure of road links of any type.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/road-closures.md"
+    },
+    {
+      "key": "RTTI:lane-closures",
+      "id": "lane-closures",
+      "scheme": "RTTI",
+      "label": "lane closures",
+      "category": "Crucial types of data on the state of the network",
+      "definition": "dynamic information disseminating the closure of a lane on road links of any type.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/lane-closures.md"
+    },
+    {
+      "key": "RTTI:roadworks",
+      "id": "roadworks",
+      "scheme": "RTTI",
+      "label": "roadworks",
+      "category": "Crucial types of data on the state of the network",
+      "definition": "dynamic information disseminating that roadworks take place on a specific segment/section of a road link (or on the entire road link).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/roadworks.md"
+    },
+    {
+      "key": "RTTI:temporary-traffic-management-measures",
+      "id": "temporary-traffic-management-measures",
+      "scheme": "RTTI",
+      "label": "temporary traffic management measures",
+      "category": "Crucial types of data on the state of the network",
+      "definition": "dynamic information disseminating temporary traffic management measures in response to the current state of or conditions along a particular segment/link or part of a road network, which can change over time due to several factors (e.g., road works, weather conditions, special events).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/temporary-traffic-management-measures.md"
+    },
+    {
+      "key": "RTTI:bridge-closures",
+      "id": "bridge-closures",
+      "scheme": "RTTI",
+      "label": "bridge closures",
+      "category": "Other types of data on the state of the network",
+      "definition": "dynamic information disseminating the closure of road rinks corresponding to bridges.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/bridge-closures.md"
+    },
+    {
+      "key": "RTTI:accidents-and-incidents",
+      "id": "accidents-and-incidents",
+      "scheme": "RTTI",
+      "label": "accidents and incidents",
+      "category": "Other types of data on the state of the network",
+      "definition": "dynamic information disseminating the occurrence of an accident or incident on a specific segment/section of a road link.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/accidents-and-incidents.md"
+    },
+    {
+      "key": "RTTI:poor-road-conditions",
+      "id": "poor-road-conditions",
+      "scheme": "RTTI",
+      "label": "poor road conditions",
+      "category": "Other types of data on the state of the network",
+      "definition": "dynamic information disseminating the prevalence of poor conditions on a specific segment/section of a road link (or on the entire road link).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/poor-road-conditions.md"
+    },
+    {
+      "key": "RTTI:weather-conditions--and-visibility",
+      "id": "weather-conditions--and-visibility",
+      "scheme": "RTTI",
+      "label": "weather conditions affecting road surface and visibility",
+      "category": "Other types of data on the state of the network",
+      "definition": "dynamic information disseminating the prevalence of (adverse) weather conditions affecting road surface and visibility and, thus, implying accident hazards for road users.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/weather-conditions--and-visibility.md"
+    },
+    {
+      "key": "RTTI:traffic-volume",
+      "id": "traffic-volume",
+      "scheme": "RTTI",
+      "label": "traffic volume",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information indicating the number of vehicles, distinguished (or not) into light and heavy vehicles, passing through a specific point (road section) within a specified time period per direction.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/traffic-volume.md"
+    },
+    {
+      "key": "RTTI:traffic-speed",
+      "id": "traffic-speed",
+      "scheme": "RTTI",
+      "label": "traffic speed",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information indicating the travel speed of vehicles passing from a specific point or along a specific road segment within a given time aggregation interval.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/traffic-speed.md"
+    },
+    {
+      "key": "RTTI:location-and--traffic-queues",
+      "id": "location-and--traffic-queues",
+      "scheme": "RTTI",
+      "label": "location and length of traffic queues",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information indicating the point of a traffic queue dissipation and its total length.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/location-and--traffic-queues.md"
+    },
+    {
+      "key": "RTTI:travel-times",
+      "id": "travel-times",
+      "scheme": "RTTI",
+      "label": "travel times",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information indicating the time required for observed vehicles to cross a specific road segment or to travel from a given point to another over a specified route under prevailing traffic conditions.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/travel-times.md"
+    },
+    {
+      "key": "RTTI:waiting-times--border-crossings",
+      "id": "waiting-times--border-crossings",
+      "scheme": "RTTI",
+      "label": "waiting times at border crossings",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynaming information indicating the average time required for vehicles to wait between their arrival at the queue of a border crossing (if any) and their departure.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/waiting-times--border-crossings.md"
+    },
+    {
+      "key": "RTTI:availability-of-delivery-areas",
+      "id": "availability-of-delivery-areas",
+      "scheme": "RTTI",
+      "label": "availability of delivery areas",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information reflecting the availability of designated places along a road network reserved for loading/unloading operations.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/availability-of-delivery-areas.md"
+    },
+    {
+      "key": "RTTI:availability-of--electric-vehicles",
+      "id": "availability-of--electric-vehicles",
+      "scheme": "RTTI",
+      "label": "availability of recharging points and stations for electric vehicles",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information reflecting the state and status of charging points and stations for electric vehicles.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/availability-of--electric-vehicles.md"
+    },
+    {
+      "key": "RTTI:availability-of--fuel-types",
+      "id": "availability-of--fuel-types",
+      "scheme": "RTTI",
+      "label": "availability of refuelling points and stations for alternative fuel types",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information reflecting the state and status of refuelling points and stations corresponding to alternative fuels.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/availability-of--fuel-types.md"
+    },
+    {
+      "key": "RTTI:price-of--hoc-recharging_refuelling",
+      "id": "price-of--hoc-recharging_refuelling",
+      "scheme": "RTTI",
+      "label": "price of ad hoc recharging/refuelling",
+      "category": "Types of data on the real-time use of the network",
+      "definition": "dynamic information reflecting the time varying price of ad hoc recharging/refuelling.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2022-670/price-of--hoc-recharging_refuelling.md"
+    },
+    {
+      "key": "SSTP:distance-from-primary-road",
+      "id": "distance-from-primary-road",
+      "scheme": "SSTP",
+      "label": "distance from primary road",
+      "category": "Static data",
+      "definition": "the distance (typically in meters) between the exit to be taken and the entry point of a truck parking area.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/distance-from-primary-road.md"
+    },
+    {
+      "key": "SSTP:identification-information--parking-area",
+      "id": "identification-information--parking-area",
+      "scheme": "SSTP",
+      "label": "identification information of the truck parking area",
+      "category": "Static data",
+      "definition": "the minimum information required for identifying a truck parking area, such as its name, national identifier (if available), and address, including the country and territorial unit in which it is located.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/identification-information--parking-area.md"
+    },
+    {
+      "key": "SSTP:indication-of--be-taken",
+      "id": "indication-of--be-taken",
+      "scheme": "SSTP",
+      "label": "indication of the Exit to be taken",
+      "category": "Static data",
+      "definition": "the minimum information required for identifying the exit or exits (if more than one) to be taken by a truck driver typically along a motorway to approach/move away from a truck parking area.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/indication-of--be-taken.md"
+    },
+    {
+      "key": "SSTP:location-information--parking-area",
+      "id": "location-information--parking-area",
+      "scheme": "SSTP",
+      "label": "location information of the entry point in the truck parking area",
+      "category": "Static data",
+      "definition": "the minimum information required for indicating the position of the entry point of a truck parking area.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/location-information--parking-area.md"
+    },
+    {
+      "key": "SSTP:price-and--parking-places",
+      "id": "price-and--parking-places",
+      "scheme": "SSTP",
+      "label": "price and currency of truck parking places",
+      "category": "Static data",
+      "definition": "the minimum information required for disseminating the (possibly time dependent) cost of parking and the applicable currency.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/price-and--parking-places.md"
+    },
+    {
+      "key": "SSTP:primary-road-identifier_direction",
+      "id": "primary-road-identifier_direction",
+      "scheme": "SSTP",
+      "label": "primary Road identifier/direction (related to truck parking)",
+      "category": "Static data",
+      "definition": "the minimum information required for indicating the road(s) (one or more – as applies) through which a truck parking area is accessible.",
+      "release": "modified",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/primary-road-identifier_direction.md"
+    },
+    {
+      "key": "SSTP:total-number--for-trucks",
+      "id": "total-number--for-trucks",
+      "scheme": "SSTP",
+      "label": "total number of free parking places for trucks",
+      "category": "Static data",
+      "definition": "the maximum (total) number of parking places dedicated to all types of trucks (truck parking capacity).",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/total-number--for-trucks.md"
+    },
+    {
+      "key": "SSTP:parking-operator-contact-information-publication-consent",
+      "id": "parking-operator-contact-information-publication-consent",
+      "scheme": "SSTP",
+      "label": "consent to publish contact information of the parking operator (for truck parking users)",
+      "category": "Static data",
+      "definition": "an appropriate value reflecting whether a parking operator agrees (or not) to make his/her contact information visible to the public.",
+      "release": "modified",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/parking-operator-contact-information-publication-consent.md"
+    },
+    {
+      "key": "SSTP:parking-operator-contact-information",
+      "id": "parking-operator-contact-information",
+      "scheme": "SSTP",
+      "label": "contact information of the parking operator (for truck parking users)",
+      "category": "Static data",
+      "definition": "the minimum information required for enabling truck parking users to reach out to parking operators (or associated company), including the name and surname (optional), telephone number, and e-mail address of their contact point.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/parking-operator-contact-information.md"
+    },
+    {
+      "key": "SSTP:description-of--service-equipment",
+      "id": "description-of--service-equipment",
+      "scheme": "SSTP",
+      "label": "description of security, safety, and service equipment (at truck parking)",
+      "category": "Static data",
+      "definition": "the minimum information required for disseminating and describing the amenities offered by a truck parking area, including security, safety, and service amenities.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/description-of--service-equipment.md"
+    },
+    {
+      "key": "SSTP:information-on--goods-vehicles",
+      "id": "information-on--goods-vehicles",
+      "scheme": "SSTP",
+      "label": "information on specific equipment or services for specific goods vehicles",
+      "category": "Static data",
+      "definition": "the minimum information required for disseminating special amenities offered by a truck parking area for specific goods vehicles.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/information-on--goods-vehicles.md"
+    },
+    {
+      "key": "SSTP:number-of--goods-vehicles",
+      "id": "number-of--goods-vehicles",
+      "scheme": "SSTP",
+      "label": "number of parking places for refrigerated  goods vehicles",
+      "category": "Static data",
+      "definition": "the number of parking places in a truck parking area that satisfy the requirements of refrigerated goods vehicles.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/number-of--goods-vehicles.md"
+    },
+    {
+      "key": "SSTP:dynamic-data--parking-places",
+      "id": "dynamic-data--parking-places",
+      "scheme": "SSTP",
+      "label": "dynamic data on the availability of parking places",
+      "category": "Dynamic data",
+      "definition": "dynamic information reflecting the state and status of a truck parking area.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_885-2013/dynamic-data--parking-places.md"
+    },
+    {
+      "key": "SRTI:category-of-the-event_condition",
+      "id": "category-of-the-event_condition",
+      "scheme": "SRTI",
+      "label": "category of the event/condition",
+      "category": "Dynamic data",
+      "definition": "the minimum information required for disseminating the type of an event/condition that is on-going or time valid.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_886-2013/category-of-the-event_condition.md"
+    },
+    {
+      "key": "SRTI:location-of-the-event_condition",
+      "id": "location-of-the-event_condition",
+      "scheme": "SRTI",
+      "label": "location of the event/condition",
+      "category": "Dynamic data",
+      "definition": "the minimum information required for disseminating the location of an event/condition that is on-going or time valid.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_886-2013/location-of-the-event_condition.md"
+    },
+    {
+      "key": "SRTI:driving-behavior-advice",
+      "id": "driving-behavior-advice",
+      "scheme": "SRTI",
+      "label": "driving behavior advice (where appropriate)",
+      "category": "Dynamic data",
+      "definition": "information broadcasted to road users and/or vehicles through available means (e.g., VMS, RDS-TMC, TPEG2-TEC, and C-ITS services) that may include suggestions for modifying/adapting their driving behavior in a way that can improve their safety and minimize the risk of accident.",
+      "release": "finalised",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_886-2013/driving-behavior-advice.md"
+    },
+    {
+      "key": "MMTIS:location-search_addresses",
+      "id": "location-search_addresses",
+      "scheme": "MMTIS",
+      "label": "addresses (building number, street name, postcode)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for matching specific locations (mainly properties) as trip origins and destinations based on their address.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_addresses.md"
+    },
+    {
+      "key": "MMTIS:location-search_topographic-places",
+      "id": "location-search_topographic-places",
+      "scheme": "MMTIS",
+      "label": "topographic places (city, town, village, suburb, administrative unit)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for matching wider locations (e.g., areas, regions, localities, cities, suburbs, towns, administrative units, or settlements) as trip origins and destinations based on their name.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_topographic-places.md"
+    },
+    {
+      "key": "MMTIS:location-search_points-of-interest",
+      "id": "location-search_points-of-interest",
+      "scheme": "MMTIS",
+      "label": "points of interest (related to transport information) to which people may wish to travel",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for matching specific locations of interest (e.g., amenities, landmarks, tourist attractions) as trip origins and destinations (covers DR(EU)1926/2017 1.b.c).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_points-of-interest.md"
+    },
+    {
+      "key": "MMTIS:trip-plans_operational-calendar--calendar-dates",
+      "id": "trip-plans_operational-calendar--calendar-dates",
+      "scheme": "MMTIS",
+      "label": "operational calendar, mapping day types to calendar dates",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required to indicate the days or periods when transportation services are operational.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plans_operational-calendar--calendar-dates.md"
+    },
+    {
+      "key": "MMTIS:location-search_identified-access-nodes",
+      "id": "location-search_identified-access-nodes",
+      "scheme": "MMTIS",
+      "label": "identified access nodes",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required to identify the location of stop or other specific places from which travellers can access scheduled or on-demand transport modes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_identified-access-nodes.md"
+    },
+    {
+      "key": "MMTIS:location-search_geometry_map-layout--access-nodes",
+      "id": "location-search_geometry_map-layout--access-nodes",
+      "scheme": "MMTIS",
+      "label": "geometry/map layout structure of access nodes",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for identifying the location of specific facilities within access nodes considering the topographical structure of access nodes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_geometry_map-layout--access-nodes.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_connection-where--be-made",
+      "id": "trip-plan-computation_connection-where--be-made",
+      "scheme": "MMTIS",
+      "label": "connection where interchanges may be made",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the attributes of connection links (enabling the transfer of travellers from one vehicle to another), essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_connection-where--be-made.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_default-transfer--at-interchanges",
+      "id": "trip-plan-computation_default-transfer--at-interchanges",
+      "scheme": "MMTIS",
+      "label": "default transfer times at interchanges",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the amount of time allocated for passengers to switch between different vehicles at interchanges, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_default-transfer--at-interchanges.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_network-topology-and-routes_lines",
+      "id": "trip-plan-computation_network-topology-and-routes_lines",
+      "scheme": "MMTIS",
+      "label": "network topology and routes/lines (topology)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the topology of the service network of scheduled transport or transport on demand modes, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_network-topology-and-routes_lines.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_transport-operators",
+      "id": "trip-plan-computation_transport-operators",
+      "scheme": "MMTIS",
+      "label": "transport operators",
+      "category": "Level of Service 1",
+      "definition": "the minimum information about the public transport companies providing scheduled transport or transport on demand services necessary to provide correct contact information to the travellers.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_transport-operators.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_board-services",
+      "id": "trip-plan-computation_board-services",
+      "scheme": "MMTIS",
+      "label": "board services (such as toilets)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the accessibility conditions of scheduled or on demand transport services’ vehicles (incl. their on-board amenities), essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_board-services.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_timetables",
+      "id": "trip-plan-computation_timetables",
+      "scheme": "MMTIS",
+      "label": "timetables",
+      "category": "Level of Service 1",
+      "definition": "(_scheduled transport modes_) the minimum information required for indicating the planned passing times of scheduled transport services’ vehicles, essential for trip plan computation purposes; (_on-demand transport_)<sup id=\"fn4\">[4](#ref4)</sup> the minimum information required for indicating the operation times, hours of operation, geographical extend (zones, flexible stops), and further limitations of “dial-a-ride services”; (_vehicle pooling_) the minimum information required for indicating the scheduled transportation times, routes/lines (topology), and further limitations of vehicle-pooling.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_timetables.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_planned-interchanges--scheduled-services",
+      "id": "trip-plan-computation_planned-interchanges--scheduled-services",
+      "scheme": "MMTIS",
+      "label": "planned interchanges between guaranteed scheduled services",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the possibility for transfer of passengers from one planned transport service to another securely interconnected, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_planned-interchanges--scheduled-services.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_hours-of-operation",
+      "id": "trip-plan-computation_hours-of-operation",
+      "scheme": "MMTIS",
+      "label": "hours of operation",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the time validity – hours of operation of scheduled or on demand transport services, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_hours-of-operation.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_facilities-of-access-nodes",
+      "id": "trip-plan-computation_facilities-of-access-nodes",
+      "scheme": "MMTIS",
+      "label": "facilities of access nodes (including platform information, help desk/information points, ticket booths, lifts_stairs, entrances and exit locations)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for describing the fixed equipment/facilities of the access nodes of scheduled or on demand transport services, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_facilities-of-access-nodes.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_accessibility-of--an-interchange",
+      "id": "trip-plan-computation_accessibility-of--an-interchange",
+      "scheme": "MMTIS",
+      "label": "accessibility of access nodes, and paths within an interchange (such as existence of lifts, escalators)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for indicating the accessibility conditions of access nodes as well as the conditions for transferring between vehicles, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_accessibility-of--an-interchange.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_site-assistance",
+      "id": "trip-plan-computation_site-assistance",
+      "scheme": "MMTIS",
+      "label": "existence of assistance services (such as existence of on-site assistance)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for describing assistance services, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_site-assistance.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_road-network",
+      "id": "trip-plan-computation_road-network",
+      "scheme": "MMTIS",
+      "label": "road network (including segregated lanes for bus/taxi)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for describing the link and node structure of a (linear) road network used for the transportation of vehicles.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_road-network.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_cycle-network",
+      "id": "trip-plan-computation_cycle-network",
+      "scheme": "MMTIS",
+      "label": "cycle network (cycle tracks, cycle lanes, bus-and-cycle lanes, on-road shared with vehicles, on-path shared with pedestrians)",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for describing the topological structure and attributes of cycle networks, essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_cycle-network.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_pedestrian-network--accessibility-facilities",
+      "id": "trip-plan-computation_pedestrian-network--accessibility-facilities",
+      "scheme": "MMTIS",
+      "label": "pedestrian network and accessibility facilities",
+      "category": "Level of Service 1",
+      "definition": "the minimum information required for describing the topological structure of pedestrian networks (physical and logical arrangements of nodes and links), essential for trip plan computation purposes.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_pedestrian-network--accessibility-facilities.md"
+    },
+    {
+      "key": "MMTIS:location-search_location-of-parking-places",
+      "id": "location-search_location-of-parking-places",
+      "scheme": "MMTIS",
+      "label": "location of parking places (on and off-street), including accessible parking places for persons with disabilities and persons with reduced mobility",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of on-street or off-street places designated for parking vehicles.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_location-of-parking-places.md"
+    },
+    {
+      "key": "MMTIS:location-search_park--ride-stops",
+      "id": "location-search_park--ride-stops",
+      "scheme": "MMTIS",
+      "label": "park & ride stops",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of park & ride stops (i.e., places where road users can park their private vehicle and transfer to another public transport mode).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_park--ride-stops.md"
+    },
+    {
+      "key": "MMTIS:location-search_park--drive-stops",
+      "id": "location-search_park--drive-stops",
+      "scheme": "MMTIS",
+      "label": "park & Drive stops",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of park & drive stops (i.e., places where road users can park their vehicle and transfer to carpooling mode).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_park--drive-stops.md"
+    },
+    {
+      "key": "MMTIS:location-search_bike-sharing-stations",
+      "id": "location-search_bike-sharing-stations",
+      "scheme": "MMTIS",
+      "label": "bike-sharing stations",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of bike sharing stations.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_bike-sharing-stations.md"
+    },
+    {
+      "key": "MMTIS:location-search_car-sharing-stations",
+      "id": "location-search_car-sharing-stations",
+      "scheme": "MMTIS",
+      "label": "car sharing stations",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of car sharing stations.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_car-sharing-stations.md"
+    },
+    {
+      "key": "MMTIS:location-search_secure-bike-parking",
+      "id": "location-search_secure-bike-parking",
+      "scheme": "MMTIS",
+      "label": "secure bike parking (such as locked bike garage)",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of secure bike parking facilities.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_secure-bike-parking.md"
+    },
+    {
+      "key": "MMTIS:location-search_scooter-parking-zones",
+      "id": "location-search_scooter-parking-zones",
+      "scheme": "MMTIS",
+      "label": "scooter parking zones",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for identifying the location of scooter parking zones (guarded and unguarded).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/location-search_scooter-parking-zones.md"
+    },
+    {
+      "key": "MMTIS:information-service_where-and-how-buy-tickets",
+      "id": "information-service_where-and-how-buy-tickets",
+      "scheme": "MMTIS",
+      "label": "where and how to buy tickets for scheduled transport, including retail channels, fulfilment methods, payment methods",
+      "category": "Level of service 2",
+      "definition": "the minimum set of information required for describing the way of purchasing a ticket for scheduled transport modes, demand responsive modes, including the location as well as the supported payment and fulfilment methods.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/information-service_where-and-how-buy-tickets.md"
+    },
+    {
+      "key": "MMTIS:information-service_where-and-how-pay-parking",
+      "id": "information-service_where-and-how-pay-parking",
+      "scheme": "MMTIS",
+      "label": "where and how to pay for parking, including retail channels, fulfilment methods, payment methods",
+      "category": "Level of service 2",
+      "definition": "the minimum set of information required for describing the way to pay for parking, including the location as well as the supported payment and fulfilment methods.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/information-service_where-and-how-pay-parking.md"
+    },
+    {
+      "key": "MMTIS:auxiliary-information_fare-network-data",
+      "id": "auxiliary-information_fare-network-data",
+      "scheme": "MMTIS",
+      "label": "fare network data (fare zones/stops and fare stages)",
+      "category": "Level of service 2",
+      "definition": "the minimum information required for describing the layout of a fare network, such as the zones of which it is comprised.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/auxiliary-information_fare-network-data.md"
+    },
+    {
+      "key": "MMTIS:auxiliary-information_standard-fare-structures",
+      "id": "auxiliary-information_standard-fare-structures",
+      "scheme": "MMTIS",
+      "label": "standard fare structures (point to point including daily and weekly fares, zonal fares, flat fares)",
+      "category": "Level of service 2",
+      "definition": "the minimum information required to describe how users of public transport services are charged (i.e., data objects and elements needed to support the definition of fare products and their parameters).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/auxiliary-information_standard-fare-structures.md"
+    },
+    {
+      "key": "MMTIS:auxiliary-information_vehicle-facilities",
+      "id": "auxiliary-information_vehicle-facilities",
+      "scheme": "MMTIS",
+      "label": "vehicle facilities, including classes of carriage, on-board Wi-Fi, capacity and access conditions for bicycles",
+      "category": "Level of service 2",
+      "definition": "the minimum information required to describe the available facilities/amenities offered by a public transport mode.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/auxiliary-information_vehicle-facilities.md"
+    },
+    {
+      "key": "MMTIS:detailed-common--fare-query_passenger-classes",
+      "id": "detailed-common--fare-query_passenger-classes",
+      "scheme": "MMTIS",
+      "label": "passenger classes (classes of passenger such as adult, child, senior, student, military/veteran, passenger with disability and passenger with reduced mobility, and qualifying conditions, and classes of travel)",
+      "category": "Level of service 3",
+      "definition": "the minimum information about passenger classes required for supporting fare queries.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/detailed-common--fare-query_passenger-classes.md"
+    },
+    {
+      "key": "MMTIS:detailed-common--fare-query_common-fare-products",
+      "id": "detailed-common--fare-query_common-fare-products",
+      "scheme": "MMTIS",
+      "label": "common fare products (access rights such as zone/point-to-point including daily and weekly tickets/single/return, eligibility of access, basic usage conditions such as validity period/operator/time of travel/interchanging, standard point-to-point fares prices for different point-to-point pairs including daily and weekly fares/zonal fare prices/flat fare prices)",
+      "category": "Level of service 3",
+      "definition": "the minimum set information about common fare products required for supporting fare queries.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/detailed-common--fare-query_common%20fare%20products.md"
+    },
+    {
+      "key": "MMTIS:detailed-common--fare-query_special-fare-products",
+      "id": "detailed-common--fare-query_special-fare-products",
+      "scheme": "MMTIS",
+      "label": "special fare products (offers with additional special conditions such as promotional fares, group fares, season passes, aggregated products combining different products, and add-on products such as parking and travel, minimum stay)",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information about special fare products required for supporting fare queries.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/detailed-common--fare-query_special-fare-products.md"
+    },
+    {
+      "key": "MMTIS:detailed-common--fare-query_basic-commercial--or-transferring",
+      "id": "detailed-common--fare-query_basic-commercial--or-transferring",
+      "scheme": "MMTIS",
+      "label": "basic commercial conditions such as refunding, replacing, exchanging or transferring",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information about basic commercial conditions required for supporting fare queries.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/detailed-common--fare-query_basic-commercial--or-transferring.md"
+    },
+    {
+      "key": "MMTIS:detailed-common--fare-query_basic-booking--minimum-stay",
+      "id": "detailed-common--fare-query_basic-booking--minimum-stay",
+      "scheme": "MMTIS",
+      "label": "basic booking conditions, such as purchase windows, validity periods, routing restrictions zonal sequence fares, minimum stay",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information required for describing basic booking conditions.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/detailed-common--fare-query_basic-booking--minimum-stay.md"
+    },
+    {
+      "key": "MMTIS:information-service_how-to-book--transport-services",
+      "id": "information-service_how-to-book--transport-services",
+      "scheme": "MMTIS",
+      "label": "how to book demand-responsive transport services, including retail channels, fulfilment methods, payment methods",
+      "category": "Level of service 3",
+      "definition": "the minimum information required to describe the way of booking demand-responsive transport services such as car-sharing, taxi and cycle-hiring services.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/information-service_how-to-book--transport-services.md"
+    },
+    {
+      "key": "MMTIS:trip-plans_detailed-cycle-network-attributes",
+      "id": "trip-plans_detailed-cycle-network-attributes",
+      "scheme": "MMTIS",
+      "label": "detailed cycle network attributes (surface quality, side-by-side cycling, shared surface, on/off road, scenic route, “walk only”, turn or access restrictions, e.g., against flow of traffic)",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information required for describing the attributes of a cycle network (physical and logical arrangement of nodes and links).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plans_detailed-cycle-network-attributes.md"
+    },
+    {
+      "key": "MMTIS:trip-plans_parameters-needed--distance-walked",
+      "id": "trip-plans_parameters-needed--distance-walked",
+      "scheme": "MMTIS",
+      "label": "parameters needed to calculate an environmental factor such as greenhouse gas emissions per vehicle type or passenger mile or per distance walked",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information required for enabling the estimation of the environmental footprint of a trip.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plans_parameters-needed--distance-walked.md"
+    },
+    {
+      "key": "MMTIS:trip-plans_parameters-needed--alternative-fuels",
+      "id": "trip-plans_parameters-needed--alternative-fuels",
+      "scheme": "MMTIS",
+      "label": "parameters needed to calculate fuel consumption of conventional and alternative fuels",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information required for estimating costs related to fuel consumption.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plans_parameters-needed--alternative-fuels.md"
+    },
+    {
+      "key": "MMTIS:trip-plan-computation_estimated-travel-times",
+      "id": "trip-plan-computation_estimated-travel-times",
+      "scheme": "MMTIS",
+      "label": "estimated travel times by day type and time-band by transport mode/combination of transport modes",
+      "category": "Level of service 3",
+      "definition": "the minimum set of information required for calculating the estimated travel times by transport mode or even combination of transport modes considering recurring conditions at/in specific time bands and day types.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/trip-plan-computation_estimated-travel-times.md"
+    },
+    {
+      "key": "MMTIS:historic-travel--on-delays_delay",
+      "id": "historic-travel--on-delays_delay",
+      "scheme": "MMTIS",
+      "label": "delay",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/historic-travel--on-delays_delay.md"
+    },
+    {
+      "key": "MMTIS:observed-data--passing-time_length-and-reason-of-delays-waterways",
+      "id": "observed-data--passing-time_length-and-reason-of-delays-waterways",
+      "scheme": "MMTIS",
+      "label": "length of, and when possible the reason for, delays in departure of more than 90 minutes for sea and inland waterways passenger services (in accordance with Article 18 of Regulation (EU) No 1177/2010)",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data--passing-time_length-and-reason-of-delays-waterways.md"
+    },
+    {
+      "key": "MMTIS:observed-data--passing-time_length-and-reason-of-delays-bus",
+      "id": "observed-data--passing-time_length-and-reason-of-delays-bus",
+      "scheme": "MMTIS",
+      "label": "length of, and when possible the reason for, delays in departure from a terminal of more than 120 minutes for regular bus and coach passenger services with a scheduled distance of 250 km or more (in accordance with Article 19 of Regulation (EU) No 181/2011)",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data--passing-time_length-and-reason-of-delays-bus.md"
+    },
+    {
+      "key": "MMTIS:observed-data--passing-time_length-and-reason-of-delays-flight",
+      "id": "observed-data--passing-time_length-and-reason-of-delays-flight",
+      "scheme": "MMTIS",
+      "label": "length of, and when possible the reason for, flight delays at departure of at least 120 minutes, and flight delays at arrival of at least 180 minutes (in accordance with Articles 5 and 6 of Regulation (EC) No 261/2004)",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data--passing-time_length-and-reason-of-delays-flight.md"
+    },
+    {
+      "key": "MMTIS:observed-data-on-cancellations_cancelations-and-reason-rail",
+      "id": "observed-data-on-cancellations_cancelations-and-reason-rail",
+      "scheme": "MMTIS",
+      "label": "cancellations, and when possible the reason, of rail passenger services",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data-on-cancellations_cancelations-and-reason-rail.md"
+    },
+    {
+      "key": "MMTIS:observed-data-on-cancellations_cancelations-and-reason-waterways",
+      "id": "observed-data-on-cancellations_cancelations-and-reason-waterways",
+      "scheme": "MMTIS",
+      "label": "cancellations, and when possible the reason, of sea and inland waterways passenger services",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data-on-cancellations_cancelations-and-reason-waterways.md"
+    },
+    {
+      "key": "MMTIS:observed-data-on-cancellations_cancelations-and-reason-bus",
+      "id": "observed-data-on-cancellations_cancelations-and-reason-bus",
+      "scheme": "MMTIS",
+      "label": "cancellations, and when possible the reason, of regular bus and coach services with a scheduled distance of 250 km or more",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data-on-cancellations_cancelations-and-reason-bus.md"
+    },
+    {
+      "key": "MMTIS:observed-data-on-cancellations_cancelations-and-reason-flights",
+      "id": "observed-data-on-cancellations_cancelations-and-reason-flights",
+      "scheme": "MMTIS",
+      "label": "cancellations, and when possible the reason, of flights",
+      "category": "Level of Service 4",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/observed-data-on-cancellations_cancelations-and-reason-flights.md"
+    },
+    {
+      "key": "MMTIS:information-on-parking-tariffs",
+      "id": "information-on-parking-tariffs",
+      "scheme": "MMTIS",
+      "label": "information on parking tariffs",
+      "category": "Level of Service 4",
+      "definition": "the minimum information required for describing parking tariffs",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/information-on-parking-tariffs.md"
+    },
+    {
+      "key": "MMTIS:passing-times--auxiliary-information_disruptions-such--the-reason",
+      "id": "passing-times--auxiliary-information_disruptions-such--the-reason",
+      "scheme": "MMTIS",
+      "label": "disruptions, such as network closures and/or diversions, and when possible, the reason",
+      "category": "Level of service 1",
+      "definition": "the minimum dynamic information required for disseminating the existence of changes in the normal operation of transport services.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/passing-times--auxiliary-information_disruptions-such--the-reason.md"
+    },
+    {
+      "key": "MMTIS:passing-times--auxiliary-information_time-status--connections-monitoring",
+      "id": "passing-times--auxiliary-information_time-status--connections-monitoring",
+      "scheme": "MMTIS",
+      "label": "time status information, such as estimated departure and arrival times of services, delays, cancellations, guaranteed connections monitoring",
+      "category": "Level of service 1",
+      "definition": "the minimum dynamic information required for providing further details about the operational status of transport services.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/passing-times--auxiliary-information_time-status--connections-monitoring.md"
+    },
+    {
+      "key": "MMTIS:passing-times--auxiliary-information_operational-status-of-access-nodes",
+      "id": "passing-times--auxiliary-information_operational-status-of-access-nodes",
+      "scheme": "MMTIS",
+      "label": "the minimum dynamic information providing insight into the operational status of access nodes features",
+      "category": "Level of service 1",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/passing-times--auxiliary-information_operational-status-of-access-nodes.md"
+    },
+    {
+      "key": "MMTIS:information-service--parking-tariffs_minimum-dynamic-information",
+      "id": "information-service--parking-tariffs_minimum-dynamic-information",
+      "scheme": "MMTIS",
+      "label": "minimum dynamic information on parking tariffs",
+      "category": "Level of service 2",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/information-service--parking-tariffs_minimum-dynamic-information.md"
+    },
+    {
+      "key": "MMTIS:availability-check-and-location_car-bike-scooter-sharing",
+      "id": "availability-check-and-location_car-bike-scooter-sharing",
+      "scheme": "MMTIS",
+      "label": "car-sharing availability and location, bike-sharing availability and location, scooter-sharing availability and location, and other vehicle-sharing availability and location",
+      "category": "Level of service 2",
+      "definition": "information disseminating the availability of shared vehicles (e.g., car, bike, scooter) at a specific location (dedicated to vehicle sharing).",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/availability-check-and-location_car-bike-scooter-sharing.md"
+    },
+    {
+      "key": "MMTIS:availability-check-and-location_dynamic-information--parking-space",
+      "id": "availability-check-and-location_dynamic-information--parking-space",
+      "scheme": "MMTIS",
+      "label": "car parking spaces available (on and off-street)",
+      "category": "Level of service 2",
+      "definition": "the minimum dynamic information required for disseminating the availability of on-street and off-street car parking space.",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/availability-check-and-location_dynamic-information--parking-space.md"
+    },
+    {
+      "key": "MMTIS:occupancy-information--the-vehicle_dynamic-information",
+      "id": "occupancy-information--the-vehicle_dynamic-information",
+      "scheme": "MMTIS",
+      "label": "dynamic information indicating the occupancy of vehicles of scheduled and on-demand mobility services",
+      "category": "Level of service 3",
+      "definition": "",
+      "release": "in_review",
+      "url": "https://github.com/NAPCORE/its-data-dictionary/blob/e58b0fe50693baa06a13b5bba85bba5c710162f5/drafts/DR_EU_2024-490/occupancy-information--the-vehicle_dynamic-information.md"
+    }
+  ],
+  "snapshot": "e58b0fe50693baa06a13b5bba85bba5c710162f5",
+  "themeTypes": {
+    "Roadworks & closures": [
+      "RTTI:roadworks",
+      "RTTI:road-closures",
+      "RTTI:lane-closures",
+      "RTTI:bridge-closures",
+      "RTTI:temporary-traffic-management-measures"
+    ],
+    "Freight & urban access": [
+      "RTTI:static-and--traffic-regulations",
+      "RTTI:other-static--traffic-regulations",
+      "RTTI:location-of--rest-areas",
+      "RTTI:availability-of-delivery-areas",
+      "SSTP:identification-information--parking-area"
+    ],
+    "Parking": [
+      "MMTIS:location-search_location-of-parking-places",
+      "MMTIS:information-on-parking-tariffs",
+      "MMTIS:availability-check-and-location_dynamic-information--parking-space",
+      "MMTIS:information-service_where-and-how-pay-parking",
+      "MMTIS:location-search_park--ride-stops",
+      "SSTP:dynamic-data--parking-places"
+    ],
+    "Public transport & multimodal": [
+      "MMTIS:trip-plan-computation_timetables",
+      "MMTIS:location-search_identified-access-nodes",
+      "MMTIS:trip-plan-computation_facilities-of-access-nodes",
+      "MMTIS:trip-plan-computation_accessibility-of--an-interchange",
+      "MMTIS:passing-times--auxiliary-information_time-status--connections-monitoring"
+    ],
+    "Shared mobility": [
+      "MMTIS:availability-check-and-location_car-bike-scooter-sharing",
+      "MMTIS:location-search_bike-sharing-stations",
+      "MMTIS:location-search_car-sharing-stations",
+      "MMTIS:location-search_scooter-parking-zones"
+    ],
+    "Cycling & walking": [
+      "MMTIS:trip-plan-computation_cycle-network",
+      "MMTIS:trip-plans_detailed-cycle-network-attributes",
+      "MMTIS:trip-plan-computation_pedestrian-network--accessibility-facilities",
+      "MMTIS:location-search_secure-bike-parking",
+      "MMTIS:location-search_bike-sharing-stations",
+      "MMTIS:availability-check-and-location_car-bike-scooter-sharing"
+    ],
+    "Road infrastructure": [
+      "RTTI:road-network--physical-attributes_geometry",
+      "RTTI:road-network--physical-attributes_road-width",
+      "RTTI:road-network--physical-attributes_number-of-lanes",
+      "RTTI:road-network--physical-attributes_junctions",
+      "RTTI:location-and--identifying-dangers",
+      "RTTI:road-classification"
+    ],
+    "Road safety": [
+      "SRTI:category-of-the-event_condition",
+      "SRTI:location-of-the-event_condition",
+      "SRTI:driving-behavior-advice",
+      "RTTI:accidents-and-incidents",
+      "RTTI:poor-road-conditions"
+    ]
+  }
+}

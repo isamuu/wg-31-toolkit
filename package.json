@@ -1,0 +1,13 @@
+{
+  "name": "napcore-wg31-toolkit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "check": "node scripts/build.mjs --check",
+    "build": "node scripts/build.mjs",
+    "build:workshop": "node scripts/build.mjs --workshop",
+    "import:workshop": "node scripts/import-workshop.mjs"
+  }
+}

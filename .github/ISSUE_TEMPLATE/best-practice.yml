@@ -1,0 +1,39 @@
+name: Propose a best practice
+description: Share a mobility-data practice for the NAPCORE WG3.1 toolkit
+title: "[Best practice] "
+body:
+  - type: markdown
+    attributes:
+      value: This issue will follow the repository's visibility. Use information and sources you can share with its audience.
+  - type: input
+    id: practice_title
+    attributes:
+      label: Practice title
+    validations:
+      required: true
+  - type: input
+    id: context
+    attributes:
+      label: Country, organisations and scope
+      placeholder: Country, lead organisation and geographic scope
+    validations:
+      required: true
+  - type: textarea
+    id: approach
+    attributes:
+      label: Challenge, approach and reusable lesson
+      description: Explain what the team did and what another organisation could reuse.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Sources and implementation stage
+      description: Link to shareable evidence and indicate whether this is an idea, pilot or operational practice.
+    validations:
+      required: true
+  - type: textarea
+    id: links
+    attributes:
+      label: Data types, standards and related practices
+      description: Include NAPCORE dictionary identifiers or NTM standards links when available.

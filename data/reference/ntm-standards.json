@@ -1,0 +1,336 @@
+{
+  "standards": [
+    {
+      "id": "9b957147-c161-4737-8ec0-f1711ad087ef",
+      "name": "APDS",
+      "fullName": "Alliance for Parking Data Standards",
+      "themes": "Shared mobility | MaaS | Parking & hubs",
+      "agreements": "Data exchange",
+      "versions": "4.1",
+      "summary": "A common data model for exchanging information between parking systems and services.",
+      "url": "https://ntm.ndw.nu/standaarden/9b957147-c161-4737-8ec0-f1711ad087ef"
+    },
+    {
+      "id": "75103e33-597d-4d94-abb6-6d21e2fbf240",
+      "name": "CDS",
+      "fullName": "Curb Data Specification",
+      "themes": "Shared mobility | Logistics | Parking & hubs",
+      "agreements": "Data exchange | Process and workflow",
+      "versions": "1.1.0",
+      "summary": "Exchange of digital curb regulations, use and activity for curbside management.",
+      "url": "https://ntm.ndw.nu/standaarden/75103e33-597d-4d94-abb6-6d21e2fbf240"
+    },
+    {
+      "id": "797c4e14-ce6a-4029-8077-cf42b621cf75",
+      "name": "CDS-M",
+      "fullName": "City Data Specification for Mobility",
+      "themes": "Shared mobility | Parking & hubs",
+      "agreements": "Process and workflow",
+      "versions": "2.0",
+      "summary": "A Dutch specification for exchanging mobility data between authorities and providers.",
+      "url": "https://ntm.ndw.nu/standaarden/797c4e14-ce6a-4029-8077-cf42b621cf75"
+    },
+    {
+      "id": "b87d19f1-1f2f-4f14-b77f-df97e6bdf577",
+      "name": "DATEX II",
+      "fullName": "Data Exchange for Traffic Telematics",
+      "themes": "Traffic management | Cycling",
+      "agreements": "Data exchange",
+      "versions": "3.6",
+      "summary": "Exchange of road traffic and travel information, including events, roadworks and parking data.",
+      "url": "https://ntm.ndw.nu/standaarden/b87d19f1-1f2f-4f14-b77f-df97e6bdf577"
+    },
+    {
+      "id": "902cb570-3342-4c3d-a2de-9dc97fe694af",
+      "name": "e-CMR",
+      "fullName": "e-CMR",
+      "themes": "Logistics",
+      "agreements": "Data exchange",
+      "versions": "D24A",
+      "summary": "Electronic freight consignment notes for road transport.",
+      "url": "https://ntm.ndw.nu/standaarden/902cb570-3342-4c3d-a2de-9dc97fe694af"
+    },
+    {
+      "id": "3732951e-25ba-4ea0-bb9e-70ed65b3fbca",
+      "name": "ERTMS",
+      "fullName": "European Rail Traffic Management Systemen",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "ETCS Baseline 4",
+      "summary": "European railway signalling and train control arrangements.",
+      "url": "https://ntm.ndw.nu/standaarden/3732951e-25ba-4ea0-bb9e-70ed65b3fbca"
+    },
+    {
+      "id": "5e6794d8-4e61-4c68-bb8b-ae8857d8d17c",
+      "name": "GBFS",
+      "fullName": "General Bikeshare Feed Specification",
+      "themes": "Shared mobility | MaaS | Cycling",
+      "agreements": "Data exchange",
+      "versions": "3.0",
+      "summary": "Public-facing information about shared vehicle systems, their locations and availability.",
+      "url": "https://ntm.ndw.nu/standaarden/5e6794d8-4e61-4c68-bb8b-ae8857d8d17c"
+    },
+    {
+      "id": "8822372f-6f01-4c62-9263-78ca1ea6055c",
+      "name": "GDF",
+      "fullName": "Geographic Data File",
+      "themes": "Traffic management",
+      "agreements": "Metadata | Data exchange",
+      "versions": "5.1",
+      "summary": "A model for describing road and transport network features and their relationships.",
+      "url": "https://ntm.ndw.nu/standaarden/8822372f-6f01-4c62-9263-78ca1ea6055c"
+    },
+    {
+      "id": "044212a0-39c2-46af-996d-7c7d97ce809d",
+      "name": "GTFS - Familie",
+      "fullName": "General Transit Feed Specification - Familie",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "April revision 2025",
+      "summary": "Family of formats for exchanging public transport schedules and real-time information.",
+      "url": "https://ntm.ndw.nu/standaarden/044212a0-39c2-46af-996d-7c7d97ce809d"
+    },
+    {
+      "id": "5edb2dbc-f718-444e-8047-ff225a722226",
+      "name": "GTFS Realtime",
+      "fullName": "General Transit Feed Specification - Realtime",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "April revision 2025",
+      "summary": "Real-time public transport updates such as vehicle positions, delays and service alerts.",
+      "url": "https://ntm.ndw.nu/standaarden/5edb2dbc-f718-444e-8047-ff225a722226"
+    },
+    {
+      "id": "df78a103-9026-4be5-b3be-bc3d38baa120",
+      "name": "GTFS Schedule",
+      "fullName": "General Transit Feed Specification - Schedule",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "April revision 2025",
+      "summary": "The scheduled element of the GTFS family, with routes, stops, trips and service calendars.",
+      "url": "https://ntm.ndw.nu/standaarden/df78a103-9026-4be5-b3be-bc3d38baa120"
+    },
+    {
+      "id": "52675509-daf8-4cc2-9463-7b9ccaf6b913",
+      "name": "IBRO",
+      "fullName": "Informatiemodel Integrale Bronregistratie Objecten",
+      "themes": "Traffic management",
+      "agreements": "Metadata | Data exchange",
+      "versions": "0.9.0",
+      "summary": "Integration of Dutch source registrations containing physical objects in public space.",
+      "url": "https://ntm.ndw.nu/standaarden/52675509-daf8-4cc2-9463-7b9ccaf6b913"
+    },
+    {
+      "id": "8d4898ab-6533-4c78-9a0e-c526a5ba0982",
+      "name": "IFOPT",
+      "fullName": "Identification of Fixed Objects in Public Transport",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "",
+      "summary": "Identification of fixed public transport objects such as stops and interchange facilities.",
+      "url": "https://ntm.ndw.nu/standaarden/8d4898ab-6533-4c78-9a0e-c526a5ba0982"
+    },
+    {
+      "id": "e49301ca-c938-4161-a088-054b63350f35",
+      "name": "IMBOR",
+      "fullName": "Informatiemodel Beheer openbare ruimte",
+      "themes": "Traffic management",
+      "agreements": "Data exchange | Process and workflow",
+      "versions": "2025",
+      "summary": "Uniform names, definitions and management data for objects in Dutch public space.",
+      "url": "https://ntm.ndw.nu/standaarden/e49301ca-c938-4161-a088-054b63350f35"
+    },
+    {
+      "id": "5ff01a5d-97e3-429c-971a-702b386da139",
+      "name": "IMGeo",
+      "fullName": "Informatiemodel Geografie",
+      "themes": "Traffic management",
+      "agreements": "Metadata | Data exchange",
+      "versions": "2.2",
+      "summary": "A Dutch model for detailed geographic objects, used for large-scale topographic registration.",
+      "url": "https://ntm.ndw.nu/standaarden/5ff01a5d-97e3-429c-971a-702b386da139"
+    },
+    {
+      "id": "a84b5a4a-6b66-4b67-9418-300bb89cdac6",
+      "name": "IMSPOOR",
+      "fullName": "Informatiemodel Spoor",
+      "themes": "Traffic management",
+      "agreements": "Metadata | Data exchange",
+      "versions": "1.2.4",
+      "summary": "A Dutch information model for rail infrastructure and related objects.",
+      "url": "https://ntm.ndw.nu/standaarden/a84b5a4a-6b66-4b67-9418-300bb89cdac6"
+    },
+    {
+      "id": "6f3d08d1-f018-45dd-a93c-7a24f8c753ab",
+      "name": "INSPIRE",
+      "fullName": "INfrastructure for SPatial InfoRmation in Europe",
+      "themes": "Traffic management",
+      "agreements": "Metadata | Data exchange | Process and workflow",
+      "versions": "2025.1",
+      "summary": "European arrangements for discovering, sharing and reusing spatial information.",
+      "url": "https://ntm.ndw.nu/standaarden/6f3d08d1-f018-45dd-a93c-7a24f8c753ab"
+    },
+    {
+      "id": "6815e5c6-4aa2-458b-8b5b-34a9aaffed3d",
+      "name": "MDS",
+      "fullName": "Mobility Data Specification",
+      "themes": "MaaS | Public transport | Parking & hubs | Cycling",
+      "agreements": "Data exchange | Process and workflow",
+      "versions": "2.0.2",
+      "summary": "Interfaces for exchanging operational data and policy information between cities and mobility providers.",
+      "url": "https://ntm.ndw.nu/standaarden/6815e5c6-4aa2-458b-8b5b-34a9aaffed3d"
+    },
+    {
+      "id": "fdf40613-e23a-46c1-82f1-2abd79ef783f",
+      "name": "NeTEx",
+      "fullName": "Network Timetable Exchange",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "9.2.4",
+      "summary": "A European format for structured public transport networks, timetables and fares.",
+      "url": "https://ntm.ndw.nu/standaarden/fdf40613-e23a-46c1-82f1-2abd79ef783f"
+    },
+    {
+      "id": "4c014927-892a-4ad8-ba00-bfee16c6b71a",
+      "name": "OCIT-C",
+      "fullName": "Open Communication Interface for Road Traffic Control Systems",
+      "themes": "Public transport | Traffic management",
+      "agreements": "Metadata | Data exchange | Process and workflow",
+      "versions": "1.2",
+      "summary": "A communications interface for road traffic control systems.",
+      "url": "https://ntm.ndw.nu/standaarden/4c014927-892a-4ad8-ba00-bfee16c6b71a"
+    },
+    {
+      "id": "dcc8ea53-9b2d-4430-8845-1e9f7726d44c",
+      "name": "OCPI",
+      "fullName": "Open Charge Point Interface",
+      "themes": "Alternative fuels",
+      "agreements": "Metadata | Data exchange | Process and workflow",
+      "versions": "2.3.0 | OCPI v2.2.1-d2",
+      "summary": "An interface between parties providing electric vehicle charging and roaming services.",
+      "url": "https://ntm.ndw.nu/standaarden/dcc8ea53-9b2d-4430-8845-1e9f7726d44c"
+    },
+    {
+      "id": "535f9bde-bf73-422f-8185-67cdc2065b87",
+      "name": "OJP",
+      "fullName": "Open Journey Planner",
+      "themes": "Shared mobility | Public transport",
+      "agreements": "Data exchange",
+      "versions": "2.0.0",
+      "summary": "An interface for connecting journey-planning services across operators and regions.",
+      "url": "https://ntm.ndw.nu/standaarden/535f9bde-bf73-422f-8185-67cdc2065b87"
+    },
+    {
+      "id": "771d7ca1-6b66-4fde-9b99-f03a781d25ba",
+      "name": "Open DRIS",
+      "fullName": "Open DRIS",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "5.0",
+      "summary": "Dutch arrangements for dynamic passenger information systems at public transport stops.",
+      "url": "https://ntm.ndw.nu/standaarden/771d7ca1-6b66-4fde-9b99-f03a781d25ba"
+    },
+    {
+      "id": "95d7118a-6bd7-437b-91af-0caacc02d385",
+      "name": "Open Wheels",
+      "fullName": "Open Wheels",
+      "themes": "Shared mobility | Cycling",
+      "agreements": "Process and workflow",
+      "versions": "1.0",
+      "summary": "Data arrangements for implementing and managing shared mobility services.",
+      "url": "https://ntm.ndw.nu/standaarden/95d7118a-6bd7-437b-91af-0caacc02d385"
+    },
+    {
+      "id": "4ba764a0-d28e-4478-bb2b-21d31481e5e0",
+      "name": "OSDM",
+      "fullName": "Open Sales and Distribution Model",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "3.6",
+      "summary": "A common model for selling and distributing transport offers and tickets.",
+      "url": "https://ntm.ndw.nu/standaarden/4ba764a0-d28e-4478-bb2b-21d31481e5e0"
+    },
+    {
+      "id": "33bdc79b-3009-4661-9a81-6f4ce5f36331",
+      "name": "SENSORIS",
+      "fullName": "Sensor Interface Specification",
+      "themes": "Traffic management",
+      "agreements": "Data exchange",
+      "versions": "1.5.1",
+      "summary": "An exchange specification for data generated by in-vehicle sensors.",
+      "url": "https://ntm.ndw.nu/standaarden/33bdc79b-3009-4661-9a81-6f4ce5f36331"
+    },
+    {
+      "id": "410969e1-8a38-44c5-b74b-d5248d70ab21",
+      "name": "SIRI",
+      "fullName": "Service Interface for Realtime Information",
+      "themes": "Public transport",
+      "agreements": "Data exchange",
+      "versions": "2.0",
+      "summary": "Exchange of real-time public transport service information.",
+      "url": "https://ntm.ndw.nu/standaarden/410969e1-8a38-44c5-b74b-d5248d70ab21"
+    },
+    {
+      "id": "e294de01-abb3-49a6-b1d4-26d0feb017f0",
+      "name": "SPDP",
+      "fullName": "Standard for Publishing Dynamic Parking Data",
+      "themes": "Parking & hubs | Cycling",
+      "agreements": "Data exchange",
+      "versions": "2.1",
+      "summary": "A profile for sharing parking information, including availability and related characteristics.",
+      "url": "https://ntm.ndw.nu/standaarden/e294de01-abb3-49a6-b1d4-26d0feb017f0"
+    },
+    {
+      "id": "0a294767-e4b6-4283-a861-016d5d8bc04d",
+      "name": "TAF-TSI",
+      "fullName": "Telematic Applications for Freight Transports - Technical Specification for Interoperability",
+      "themes": "Logistics",
+      "agreements": "Data exchange",
+      "versions": "2.5.0 | 3.5.1",
+      "summary": "Interoperability requirements for telematics applications for rail freight.",
+      "url": "https://ntm.ndw.nu/standaarden/0a294767-e4b6-4283-a861-016d5d8bc04d"
+    },
+    {
+      "id": "bc901a0f-7e9d-47b1-9450-a76846b67ebf",
+      "name": "TAP TSI",
+      "fullName": "Technical Specification for Interoperability for Telematics Applications for Passengers",
+      "themes": "Public transport",
+      "agreements": "Data exchange | Process and workflow",
+      "versions": "1.0",
+      "summary": "Interoperability requirements for telematics applications for rail passengers.",
+      "url": "https://ntm.ndw.nu/standaarden/bc901a0f-7e9d-47b1-9450-a76846b67ebf"
+    },
+    {
+      "id": "dfcafb35-c7dc-4e2f-9991-096d7076ed7b",
+      "name": "TN-ITS",
+      "fullName": "TN-ITS Transport Network ITS Services",
+      "themes": "Traffic management",
+      "agreements": "Data exchange",
+      "versions": "CEN/TS 17268:2018",
+      "summary": "Exchange of changes to road attributes between road authorities and map or service providers.",
+      "url": "https://ntm.ndw.nu/standaarden/dfcafb35-c7dc-4e2f-9991-096d7076ed7b"
+    },
+    {
+      "id": "77f577bc-12e0-4f50-bbf6-d2a2eedf880e",
+      "name": "TOMP-API",
+      "fullName": "Transport Operator - MaaS Provider API",
+      "themes": "Shared mobility | MaaS | Public transport | Parking & hubs | Cycling",
+      "agreements": "Metadata | Data exchange | Process and workflow",
+      "versions": "1.6.1 | 2.0",
+      "summary": "An interface between mobility operators and MaaS providers for planning and completing trips.",
+      "url": "https://ntm.ndw.nu/standaarden/77f577bc-12e0-4f50-bbf6-d2a2eedf880e"
+    },
+    {
+      "id": "f5e331f6-aaa3-4509-887f-bb19f5f10e4e",
+      "name": "Transmodel",
+      "fullName": "Public Transport Reference Data Model (EN 12896)",
+      "themes": "Public transport",
+      "agreements": "Metadata",
+      "versions": "6.2",
+      "summary": "A reference data model for public transport concepts and processes.",
+      "url": "https://ntm.ndw.nu/standaarden/f5e331f6-aaa3-4509-887f-bb19f5f10e4e"
+    }
+  ],
+  "standardsSource": "https://ntm.ndw.nu/standaarden",
+  "standardsDate": "2026-12-15"
+}
