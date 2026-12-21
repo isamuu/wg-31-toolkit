@@ -32,3 +32,13 @@ The repository includes two fictional practice records. The workshop collection 
 - Example imagery is illustrative. Confirm the toolkit's code and content licensing with the owning organisation before public release.
 
 See the [contribution guide](CONTRIBUTING.md) to submit, edit or publish a practice.
+
+## Dutch roadworks guide
+
+The homepage opens a two-step planning guide. Enter a role and optional location, then select the impact on traffic. The report links to the existing RTTI dictionary entries and DATEX II record. The example uses fictional times and a fictional road. The Resources menu retains the catalogue, standards, connections and workshop tools.
+
+The location is free text. The guide does not geocode it, infer legal coverage or send a notification. Users check the official Dutch map and optionally choose the network. The dates come from the existing legal snapshot. Answers remain in page memory until reset or reload. A downloaded checklist includes the entered location.
+
+Edit the guide in `src/guide.js`, `src/guide.css` and `src/roadscape.svg`. The build inlines these files for offline use. Run `npm run check` to test the guide against the pinned references. Recheck the official sources before changing reporting advice or dates.
+
+Use `npm run build` for the public demo. The separate `npm run build:workshop` uses only the locally imported collection, retains the original workshop browser storage key and omits the public submission link. Keep that output and any exported workshop data private.
