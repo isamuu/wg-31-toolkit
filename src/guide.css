@@ -1,0 +1,105 @@
+/* Operator guide and compact navigation, shared by both builds */
+body{min-height:100vh;display:flex;flex-direction:column}
+main{flex:1}
+main:focus{outline:none}
+.top{border-top:0}
+.top .wrap,.road-width,footer .wrap{width:min(1200px,90%);margin-inline:auto}
+.top .wrap{min-height:84px}
+.brand-title{border-left:1px solid #c9d4e4;font-size:16px;letter-spacing:-.02em;color:var(--navy);margin-left:7px;padding:5px 0 5px 18px;font-weight:650}
+.nav{gap:clamp(10px,2vw,32px)}
+.nav a,.tool-menu summary{font-size:15px;display:block;padding:9px 2px;color:var(--mute);font-weight:620;cursor:pointer;border-radius:0;white-space:nowrap;list-style:none}
+.nav a:hover,.nav a.active,.tool-menu summary:hover,.tool-menu[open] summary{color:var(--navy);background:none;box-shadow:inset 0 -3px var(--yellow)}
+.tool-menu{position:relative}
+.tool-menu summary::-webkit-details-marker,.road-page summary::-webkit-details-marker{display:none}
+.tool-menu summary:after{content:"";display:inline-block;width:6px;height:6px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:0 3px 3px 10px}
+.tool-menu>div{position:absolute;right:0;top:calc(100% + 6px);padding:10px;background:white;border:1px solid var(--line);border-radius:12px;box-shadow:0 12px 30px #102e561c;min-width:215px}
+.tool-menu div a{padding:10px 12px;border:0;text-align:left;border-radius:6px}
+.tool-menu div a:hover,.tool-menu div a.active{background:#edf5ff;box-shadow:none}
+body:is([data-view=home],[data-view=examples],[data-view=about],[data-view=report],[data-view=guide]){background:white}
+.road-hero{position:relative;overflow:hidden;background:#eef7ff;isolation:isolate}
+.road-scene{position:absolute;inset:0 0 0 auto;width:61%;z-index:-1;background:linear-gradient(#b9e2ff,#ecf8ff 70%)}
+.road-scene svg{width:100%;height:100%;display:block}
+.road-intro{padding-block:clamp(54px,5.4vw,86px);width:45%;color:#122d5c}
+.guide-country{font-size:15px;display:flex;align-items:center;font-weight:620;gap:10px;color:#294975}
+.nl-flag{height:15px;width:22px;display:inline-block;flex:none;background:linear-gradient(#ba2537 33.33%,#fff 33.33% 66.66%,#20468e 66.66%);box-shadow:0 0 0 1px #112c5814;border-radius:2px}
+.guide-country span:last-child{padding-left:12px;border-left:1px solid #9db1c7;margin-left:3px}
+.road-intro h1,.road-page h1{font-size:clamp(48px,5.05vw,78px);font-weight:755;line-height:1.04;letter-spacing:-.055em;margin:23px 0 20px;text-wrap:balance;color:#102d5c}
+.road-intro p,.road-page>p{font-size:clamp(18px,1.42vw,21px);line-height:1.55;max-width:445px;color:#354c6a;margin:0 0 28px}
+.road-cta{background:#ffcf39;display:inline-flex;align-items:center;justify-content:center;gap:22px;color:#102954;min-height:55px;padding:14px 23px;font-size:17px;border-radius:9px;font-weight:720;border:none;line-height:1.3;text-decoration:none;transition:background .15s}
+.road-cta:hover{background:#ffdb65}
+.guide-arrow{font:normal 26px/1 system-ui}
+.shortcuts{display:grid;grid-template-columns:1fr 1fr;gap:36px;padding:clamp(36px,4.2vw,66px) 0}
+.shortcuts a{display:flex;gap:20px;align-items:flex-start;color:var(--navy);text-decoration:none;padding:26px 28px;border:1px solid #d5e0ec;border-radius:15px;transition:background .15s,border-color .15s}
+.shortcuts a:hover,.guide-choice:hover{border-color:#7292c2;background:#f6fbff}
+.shortcuts h2,.road-page h2{color:#102d5c;font-size:clamp(20px,1.6vw,24px);letter-spacing:-.03em;line-height:1.3;margin:0}
+.shortcuts p{margin:6px 0 0;color:var(--mute);max-width:390px}
+.quick-icon{color:#144e93;background:#e6f2ff;display:grid;place-items:center;flex:0 0 50px;height:50px;border-radius:13px}
+.shortcuts a:last-child .quick-icon{background:#fff3cb;color:#885608}
+.shortcuts .guide-arrow{margin-left:auto;align-self:center}
+.road-page{max-width:720px;width:90%;margin:0 auto;padding:32px 0 68px;color:#2d4463;overflow-wrap:anywhere}
+.road-top,.report-heading,.guide-choice,.example-link,.road-page summary,.report-place{display:flex;gap:18px;align-items:center;justify-content:space-between}
+.road-top{margin-bottom:34px}
+.road-page h1{font-size:clamp(34px,4vw,48px);margin:12px 0 16px}
+.road-page>p{max-width:680px;font-size:18px}
+.guide-step{color:#32649b;font-size:14px;font-weight:710}
+.guide-box{display:grid;gap:20px;border-radius:16px;padding:28px;background:#f2f7fc;border:1px solid #d8e5f1}
+.guide-box>*{min-width:0;margin:0}
+.guide-box .field{font-size:16px;color:var(--deep);gap:7px}
+.guide-box :is(input:not([type=checkbox]),select){width:100%;min-width:0;min-height:48px;padding:10px 12px;background:white;border:1px solid #afc1d9;color:#142d53;border-radius:8px;font-size:16px;font-weight:450}
+.road-page small{font-weight:430;font-size:15px;color:#485d76;line-height:1.5;display:block;margin-top:3px}
+.guide-box>small{margin-top:-8px}
+.road-page details{border-top:1px solid #d2deeb}
+.road-page summary,.example-link{list-style:none;cursor:pointer;font-size:17px;color:var(--navy);font-weight:660;padding:16px 0}
+.road-page summary:after{content:"+";font:500 24px/1 system-ui}
+.road-page details[open] summary:after{content:"−"}
+.road-page details p{margin:0 0 16px}
+.road-page .guide-box button{justify-self:start}
+.guide-list{display:grid;gap:14px}
+.guide-choice{padding:20px 24px;border:1px solid #cddbeb;background:white;border-radius:12px;text-align:left;font-size:18px;color:var(--navy)}
+.report-place{margin:0 0 18px;gap:13px}
+.report-place svg{flex:none}
+.report-place span{margin-right:auto;min-width:0}
+.report-heading span{font-size:14px}
+.guide-task{display:flex;align-items:start;gap:14px;padding:13px 0;border-top:1px solid var(--line);cursor:pointer}
+.guide-task input{accent-color:var(--navy);width:20px;height:20px;flex-shrink:0;margin:3px 0 0}
+.guide-task span{min-width:0}
+.guide-task:has(:checked) strong{color:#08634c}
+.guide-more,.guide-send h2{margin:30px 0 15px}
+.guide-more h2{margin:0 0 15px}
+.road-page .actions{gap:21px}
+footer{background:#f9fbfe}
+@media(min-width:1650px){.road-scene{width:calc(50% + 170px)}}
+@media(max-width:1000px){
+  .top .wrap{padding-block:15px;min-height:0;gap:12px}
+  .nav{order:initial;flex:0 1 auto;gap:16px}
+  .brand-title{display:none}
+  .road-intro{width:50%}
+  .road-scene{width:56%}
+  .shortcuts{gap:15px}
+  .shortcuts a{gap:14px;padding:20px}
+}
+@media(max-width:760px){
+  .top .wrap{padding-bottom:4px;gap:6px}
+  .brand-title{display:block;font-size:14px;padding-left:12px;margin-left:0}
+  .brand .wordmark{font-size:25px}
+  .nav{flex:0 0 100%;justify-content:space-between;gap:4px}
+  .nav>a,.tool-menu summary{font-size:clamp(12px,3.3vw,15px)}
+  .road-intro{width:100%;padding:35px 0 0}
+  .road-intro h1{font-size:clamp(42px,10.8vw,56px);margin:16px 0}
+  .road-intro p{font-size:17px;margin-bottom:20px}
+  .road-cta{font-size:16px;padding:12px 18px;min-height:50px}
+  .road-scene{width:100%;height:55vw;position:relative;order:2;margin-top:-3vw;mask-image:linear-gradient(transparent,#000 22%)}
+  .road-hero{display:flex;flex-direction:column}
+  .shortcuts{grid-template-columns:1fr;padding:24px 0}
+  .shortcuts p{font-size:15px}
+  .shortcuts h2{font-size:19px}
+  .quick-icon{height:38px;flex-basis:38px;border-radius:9px}
+  .quick-icon svg{width:22px}
+  .road-page{padding-top:22px}
+  .road-top{margin-bottom:26px}
+  .guide-country,.road-top{font-size:14px}
+  .guide-box{padding:18px;gap:16px}
+  .guide-choice{padding:16px}
+  .road-page>p{font-size:17px}
+}
+@media(max-width:375px){.nav>a,.tool-menu summary{font-size:11.5px}.quick-icon{display:none}.brand-title{font-size:12px}.shortcuts a{gap:8px}.road-top{font-size:13px;gap:5px}}
