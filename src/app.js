@@ -2,7 +2,7 @@
 
 const seed = JSON.parse(document.getElementById("seed-data").textContent);
 const { vocab, schema, labels, types, legal, maturityUrl, standards, themeTypes, standardsSource, standardsDate } = seed;
-const storageKey = "napcore-wg31-repository-workshop-v1";
+const storageKey = seed.workshop ? "napcore-wg31-workshop-v1" : "napcore-wg31-repository-workshop-v1";
 const workshopKey = storageKey + "-active";
 let workshopActive = false;
 const typeIndex = new Map(types.map(type => [type.key, type]));
@@ -31,7 +31,7 @@ const escape = value => String(value ?? "").replace(/[&<>"']/g, ch => ({
 })[ch]);
 const en = value => encodeURIComponent(value);
 const params = (base, values) => "#" + base + "?" + new URLSearchParams(values).toString();
-const slug = () => location.hash.slice(1).split("?")[0] || "practices";
+const slug = () => location.hash.slice(1).split("?")[0] || "home";
 const routeParams = () => new URLSearchParams(location.hash.split("?")[1] || "");
 const all = (selector, root = document) => [...root.querySelectorAll(selector)];
 const getPractice = id => data.practices.find(practice => practice.id === id);
@@ -100,7 +100,8 @@ function validate(candidate) {
 }
 
 try {
-  const saved = sessionStorage.getItem(workshopKey) === "1" && localStorage.getItem(storageKey);
+  const mode = sessionStorage.getItem(workshopKey);
+  const saved = (mode === "1" || (seed.workshop && mode === null)) && localStorage.getItem(storageKey);
   if (saved) {
     data = validate(JSON.parse(saved));
     workshopActive = true;
@@ -390,7 +391,9 @@ function showConnections() {
 }
 
 function showDictionary() {
-  main.innerHTML = '<div class="wrap page">' + header("ITS Data Dictionary","Browse the 108 identifiers in the source snapshot. Each type shows linked practices and the legal mapping by network, legal basis and date.") +
+  main.innerHTML = '<div class="wrap page">' + header("Browse by data type","A data type is one kind of information, like a lane closure. This dictionary explains each term and links to the rules and examples. Try searching for roadworks.") +
+    '<p class="actions">For roadworks ' + ["RTTI:roadworks","RTTI:lane-closures","RTTI:road-closures"].map(key =>
+      '<a class="button" href="#type/' + en(key) + '">' + escape(typeIndex.get(key).label) + '</a>').join("") + '</p>' +
     '<div class="block"><div class="select-row table-filter">' + field("dictionaryQuery","Search","",{type:"search",placeholder:"Data type, definition or identifier"}) +
     select("dictionaryScheme","ITS scheme",sorted(types.map(type => type.scheme)),"","All schemes") +
     select("linked","Practice links",[["yes","With links"],["no","Without links"]],"","All data types") +
@@ -429,7 +432,7 @@ function showType(key) {
       relatedStandards.set(standard.standard,examples);
     }
   }
-  main.innerHTML = '<div class="wrap page"><a class="text-link back" href="#dictionary">Back to dictionary</a>' +
+  main.innerHTML = '<div class="wrap page">' + guideReturn(key) + '<a class="text-link back" href="#dictionary">Back to dictionary</a>' +
     header(type.label,type.definition,'<div class="actions">' + connectionLink("type",key,"View connections","button") +
       external(type.url,"Open dictionary source") + '</div>') +
     '<div class="meta">' + pill(type.scheme) + pill(type.category,"neutral") +
@@ -556,7 +559,7 @@ function showWorkspace() {
   document.getElementById("toggle-workshop").onclick = () => {
     try {
       if (workshopActive) {
-        sessionStorage.removeItem(workshopKey);
+        sessionStorage.setItem(workshopKey,"0");
         data = seedRecords;
         workshopActive = false;
       } else {
@@ -640,11 +643,13 @@ function showMissing(label) {
 }
 
 function render() {
-  document.getElementById("catalogue-mode").hidden = !workshopActive;
   const [page,segment] = slug().split("/");
+  document.body.dataset.view = page;
+  document.getElementById("catalogue-mode").hidden = !workshopActive || ["home","guide","report","examples","about"].includes(page);
   const id = segment ? decodeURIComponent(segment) : undefined;
   // IDs are generated without slashes. Dictionary IDs can contain URL-safe punctuation.
-  const navigation = {catalogue:"practices",practice:"practices",edit:"practices",add:"practices",type:"dictionary",standard:"standards",
+  document.querySelector(".tool-menu").open = false;
+  const navigation = {report:"guide",catalogue:"practices",practice:"practices",edit:"practices",add:"practices",type:"dictionary",standard:"standards",
     nap:"workspace","nap-add":"workspace"};
   for (const link of all("[data-nav]")) {
     const active = link.dataset.nav === (navigation[page] || page);
@@ -652,7 +657,7 @@ function render() {
     if (active) link.setAttribute("aria-current","page");
     else link.removeAttribute("aria-current");
   }
-  const pages = {practices:showCatalogue,catalogue:showCatalogue,practice:showPractice,add:showEditor,edit:showEditor,
+  const pages = {home:showHome,guide:showGuide,report:showReport,examples:showExamples,about:showAbout,practices:showCatalogue,catalogue:showCatalogue,practice:showPractice,add:showEditor,edit:showEditor,
     connections:showConnections,dictionary:showDictionary,type:showType,standards:showStandards,standard:showStandard,
     workspace:showWorkspace,nap:showProfile,"nap-add":showProfile};
   if (Object.hasOwn(pages,page)) pages[page](id);

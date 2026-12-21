@@ -5,7 +5,7 @@
   "type": "module",
   "engines": { "node": ">=22" },
   "scripts": {
-    "check": "node scripts/build.mjs --check",
+    "check": "node scripts/build.mjs --check && node scripts/check-guide.mjs",
     "build": "node scripts/build.mjs",
     "build:workshop": "node scripts/build.mjs --workshop",
     "import:workshop": "node scripts/import-workshop.mjs"
